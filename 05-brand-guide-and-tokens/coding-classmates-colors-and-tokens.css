@@ -1,0 +1,38 @@
+/* Coding Classmates brand tokens */
+:root {
+  /* Colors */
+  --cc-brand-blue: #065ED4;   /* RGB 6, 94, 212 */
+  --cc-owl-yellow: #FFC211;   /* RGB 255, 194, 17 */
+  --cc-deep-blue: #03327A;    /* RGB 3, 50, 122 */
+  --cc-studio-black: #0B0B0B; /* RGB 11, 11, 11 */
+  --cc-crisp-white: #FFFFFF;  /* RGB 255, 255, 255 */
+  --cc-light-slate: #F1F5F9;  /* RGB 241, 245, 249 */
+
+  /* Typography */
+  --cc-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cc-weight-regular: 400;
+  --cc-weight-medium: 500;
+  --cc-weight-bold: 700;
+  --cc-weight-extrabold: 800;
+  --cc-weight-black: 900;
+
+  /* Shape */
+  --cc-radius-pill: 999px;
+  --cc-radius-button: 16px;
+  --cc-radius-card: 28px;
+  --cc-icon-corner-ratio: 0.22; /* rounded app icon corner radius as a share of its size */
+}
+
+/* Pill tag on dark backgrounds: solid Brand Blue with bold white text */
+.cc-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5em 1.1em;
+  border-radius: var(--cc-radius-pill);
+  background: var(--cc-brand-blue);
+  color: var(--cc-crisp-white);
+  font-family: var(--cc-font-family);
+  font-weight: var(--cc-weight-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}

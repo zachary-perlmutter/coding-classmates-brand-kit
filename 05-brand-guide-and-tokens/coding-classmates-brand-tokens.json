@@ -1,0 +1,27 @@
+{
+  "brand": "Coding Classmates",
+  "color": {
+    "brand-blue":   { "hex": "#065ED4", "rgb": [6, 94, 212],   "usage": "Primary brand color, logo background, primary buttons, pill tags" },
+    "owl-yellow":   { "hex": "#FFC211", "rgb": [255, 194, 17], "usage": "Owl body, highlight words on dark backgrounds, accent buttons" },
+    "deep-blue":    { "hex": "#03327A", "rgb": [3, 50, 122],   "usage": "Supporting dark blue shade" },
+    "studio-black": { "hex": "#0B0B0B", "rgb": [11, 11, 11],   "usage": "Dark mode and thumbnail backgrounds" },
+    "crisp-white":  { "hex": "#FFFFFF", "rgb": [255, 255, 255], "usage": "Light backgrounds, text on dark and blue" },
+    "light-slate":  { "hex": "#F1F5F9", "rgb": [241, 245, 249], "usage": "Light neutral surface" }
+  },
+  "typography": {
+    "fontFamily": "Inter",
+    "fallback": "system-ui, -apple-system, Segoe UI, Roboto, sans-serif",
+    "weights": {
+      "display-black": 900,
+      "display-extrabold": 800,
+      "heading-bold": 700,
+      "body-medium": 500,
+      "body-regular": 400
+    },
+    "wordmark": { "weight": 800, "letterSpacing": "-0.027em", "lines": ["Coding", "Classmates"] }
+  },
+  "components": {
+    "pillOnDark": { "background": "#065ED4", "text": "#FFFFFF", "weight": 700, "radius": "999px" },
+    "thumbnailDark": { "background": "#0B0B0B", "glow": "#065ED4", "headline": "#FFFFFF", "highlight": "#FFC211" }
+  }
+}
